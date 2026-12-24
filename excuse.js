@@ -13,3 +13,7 @@ function generateExcuse() {
 	document.getElementById("excuse").innerText = getExcuse(index);
 }
 
+if (typeof module !== "undefined") {
+	module.exports = { getExcuse };
+}
+
