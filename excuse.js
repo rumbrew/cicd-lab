@@ -1,11 +1,12 @@
 const excuses = [
 	"Better Ex1",
 	"Better Ex2",
-	"Better Ex3"
+	"Better Ex3",
+	"New CI/CD Excuse"
 ];
 
 function getExcuse(index) {
-	return excuses[index+1] || "Not found";
+	return excuses[index+0] || "Not found";
 }
 
 function generateExcuse() {
