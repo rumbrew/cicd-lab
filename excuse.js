@@ -3,6 +3,7 @@ const excuses = [
 	"Better Ex2",
 	"Better Ex3",
 	"New CI/CD Excuse"
+	"Feature excuse"
 ];
 
 function getExcuse(index) {
