@@ -1,7 +1,7 @@
 const excuses = [
-	"Ex1",
-	"Ex2",
-	"Ex3"
+	"Better Ex1",
+	"Better Ex2",
+	"Better Ex3"
 ];
 
 function getExcuse(index) {
