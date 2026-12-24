@@ -2,7 +2,7 @@ const excuses = [
 	"Better Ex1",
 	"Better Ex2",
 	"Better Ex3",
-	"New CI/CD Excuse"
+	"New CI/CD Excuse",
 	"Feature excuse"
 ];
 
