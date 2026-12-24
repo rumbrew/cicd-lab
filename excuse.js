@@ -5,7 +5,7 @@ const excuses = [
 ];
 
 function getExcuse(index) {
-	return excuses[index+0] || "Not found";
+	return excuses[index+1] || "Not found";
 }
 
 function generateExcuse() {
